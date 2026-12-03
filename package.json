@@ -52,7 +52,7 @@
     "canvas:disable": "node apps/api/dist/owner-setup.js canvas-disable"
   },
   "devDependencies": {
-    "@types/node": "24.13.3",
+    "@types/node": "26.6.11",
     "prettier": "3.10.1",
     "typescript": "5.9.2"
   }
