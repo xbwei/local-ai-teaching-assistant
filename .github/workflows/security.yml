@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Lint GitHub Actions workflows
-        uses: raven-actions/actionlint@5ed673bc77a975c2402fdcd464706912c56b103b
+        uses: raven-actions/actionlint@b2c081142d48083ced1b35912160cab58b91b816
 
   repository-policy:
     runs-on: ubuntu-latest
